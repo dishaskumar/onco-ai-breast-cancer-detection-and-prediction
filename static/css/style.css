@@ -1,0 +1,41 @@
+.bg-image {
+    background-image: url('../images/background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent overlay */
+    background-blend-mode: darken; /* Ensure text readability */
+}
+
+/* Ensure content is readable over background */
+.container {
+    color: #333;
+}
+
+.alert, .btn, .form-control {
+    opacity: 1; /* Ensure form elements are fully opaque */
+}
+
+/* Style for uploaded image */
+.uploaded-image {
+    max-width: 600px;
+    max-height: 600px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .uploaded-image {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    .container {
+        padding: 10px;
+    }
+    h1, h2 {
+        font-size: 1.5rem;
+    }
+}
